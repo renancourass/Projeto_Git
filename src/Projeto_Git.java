@@ -2,7 +2,6 @@
  * 
  */
 
-
 /**
  * @author Renan Couras
  * Exemplo de integração do Eclipse com o GitHub
